@@ -1,4 +1,4 @@
-cpp
+
 #ifndef ENCRYPTED_NOTE_H
 #define ENCRYPTED_NOTE_H
 
