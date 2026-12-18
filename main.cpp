@@ -1,6 +1,7 @@
 #include <iostream>
 #include <memory>
 
+#include "Analytics.h"
 #include "TextNote.h"
 #include "ChecklistNote.h"
 #include "CodeNote.h"
@@ -53,6 +54,9 @@ int main() {
 
     // Display note count
     cout << "Total notes: " << manager.getNoteCount() << endl;
+
+    cout << '\n';
+    note_analytics::print(note_analytics::collect(manager), cout);
 
     return 0;
 }
