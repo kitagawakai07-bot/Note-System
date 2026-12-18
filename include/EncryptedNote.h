@@ -33,7 +33,6 @@ public:
     // Getter & Setter phục vụ StorageService lưu trữ
     string getRawContentForStorage() const;
     string getPassword() const;
-    void setCreatedAt(const string& date);
 };
 
 #endif

@@ -35,6 +35,7 @@ public:
     void setTitle(string title);
     void setCategory(string category);
     void setTags(vector<string> tags);
+    void setCreatedAt(const string& date);
 };
 
 #endif

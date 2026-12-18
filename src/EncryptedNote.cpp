@@ -79,7 +79,3 @@ string EncryptedNote::getRawContentForStorage() const {
 string EncryptedNote::getPassword() const {
     return password;
 }
-
-void EncryptedNote::setCreatedAt(const string& date) {
-    this->createdAt = date;
-}

@@ -145,6 +145,7 @@ vector<shared_ptr<abstractNote>> StorageService::loadNotes() const {
 
         if (note != nullptr) {
             note->setTags(tags);
+            note->setCreatedAt(createdAt);
             loadedNotes.push_back(note);
         }
     }
